@@ -43,3 +43,12 @@ Results
 Tools
 
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Google Colab.
+
+
+## Dataset Access
+
+The dataset is from Kaggle's House Prices: Advanced Regression Techniques competition.
+
+To run the notebook, download the training dataset (`train.csv`) from Kaggle and upload it to the Google Colab session.
+
+The notebook expects the file at `/content/train.csv`.
